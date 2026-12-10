@@ -10,7 +10,7 @@ The site uses plain HTML, CSS, and JavaScript. It has no third-party frontend de
 | --- | --- |
 | `index.html` | English homepage content, section navigation, and contact links |
 | `style.css` | Typography, layout, responsive breakpoints, and keyboard focus styles |
-| `script.js` | Marks the current navigation link when the URL fragment changes |
+| `script.js` | Marks the section currently being read during scrolling, section navigation, and browser history changes |
 | `404.html` | Custom page for missing routes on GitHub Pages |
 | `favicon.ico` | Monochrome initials for browser tabs |
 | `social-preview.png` | Open Graph image for shared links |
